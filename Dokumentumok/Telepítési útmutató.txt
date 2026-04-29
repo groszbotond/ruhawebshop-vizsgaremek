@@ -1,0 +1,60 @@
+Telepítési útmutató
+
+    Telepíteni kell a szükséges programokat: PHP, Composer, MySQL, Node.js, npm.
+
+    Le kell tölteni a projekt forráskódját a GitHub repositoryból [user query].
+
+    A backend mappában futtatni kell a következő parancsot:
+
+    bash
+    composer install
+
+    Az .env.example fájlból létre kell hozni az .env fájlt.
+
+    Az .env fájlban be kell állítani az adatbázis kapcsolat adatait:
+
+        DB_DATABASE
+
+        DB_USERNAME
+
+        DB_PASSWORD
+
+    Le kell generálni az alkalmazáskulcsot:
+
+    bash
+    php artisan key:generate
+
+    Az adatbázist létre kell hozni MySQL-ben, majd vagy importálni kell az SQL exportot, vagy futtatni kell a migrációkat.
+
+    Migráció futtatása:
+
+    bash
+    php artisan migrate
+
+    Ha szükséges, a mintaadatok seederekkel tölthetők be:
+
+    bash
+    php artisan db:seed
+
+    A backend indítása:
+
+    bash
+    php artisan serve
+
+    A frontend mappában telepíteni kell a szükséges csomagokat:
+
+    bash
+    npm install
+
+    A frontend indítása:
+
+    bash
+    npm run dev
+
+    vagy
+
+    bash
+    npm start
+
+    A rendszer használatához a backendnek és a frontendnek egyszerre kell futnia.
+ run dev
